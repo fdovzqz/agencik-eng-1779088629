@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Café Tierra — Especialidad de origen en el corazón de Roma Norte, CDMX. Granos seleccionados, tostado artesanal y ambiente acogedor." />
+  <title>Café Tierra · Especialidad Roma Norte CDMX</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Café Tierra</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#visitanos">Visítanos</a></li>
+        <li><a href="#visitanos" class="btn-nav">Reservar mesa</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Café de especialidad · Roma Norte, CDMX</p>
+      <h1 class="hero-title">El café que <em>despierta</em><br />el alma de la tierra</h1>
+      <p class="hero-subtitle">Granos de origen seleccionados en Oaxaca, Chiapas y Veracruz. Tostado artesanal a la vista, servido con amor cada mañana.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Ver el menú</a>
+        <a href="#visitanos" class="btn btn-secondary">Cómo llegar</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>3</strong><span>Orígenes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>+8</strong><span>Métodos de extracción</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>2015</strong><span>Desde</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-img">
+          <div class="img-placeholder img-barista">
+            <div class="img-overlay-text">
+              <span>Tostado artesanal</span>
+              <small>en tienda cada semana</small>
+            </div>
+          </div>
+        </div>
+        <div class="nosotros-text">
+          <p class="section-eyebrow">Nuestra historia</p>
+          <h2 class="section-title">Más que café,<br />una experiencia sensorial</h2>
+          <p>Fundado en 2015 en la colonia Roma Norte, Café Tierra nació del sueño de acercar el café de especialidad mexicano a la mesa de todos. Trabajamos directamente con productores de Oaxaca, Chiapas y Veracruz bajo comercio justo.</p>
+          <p>Cada taza es el resultado de semanas de cuidado: desde la selección del grano verde, el tostado en nuestra máquina Probat vintage, hasta la extracción que realiza nuestro equipo de baristas certificados.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feature-icon">🌱</span>
+              <div><strong>Comercio justo</strong><p>Pagamos sobreprecio al productor para sostener calidad de vida en origen.</p></div>
+            </li>
+            <li>
+              <span class="feature-icon">🔥</span>
+              <div><strong>Tostado fresco</strong><p>Tostamos en tienda cada lunes. Garantizamos frescura de 7 días.</p></div>
+            </li>
+            <li>
+              <span class="feature-icon">🏆</span>
+              <div><strong>Baristas certificados</strong><p>Todo nuestro equipo cuenta con certificación SCA nivel intermedio.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Lo que servimos</p>
+        <h2 class="section-title">Nuestro menú</h2>
+        <p class="section-desc">Bebidas preparadas con granos de especialidad +85 puntos SCA. Precios en pesos mexicanos.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="bebidas">Bebidas calientes</button>
+        <button class="tab-btn" data-tab="frias">Bebidas frías</button>
+        <button class="tab-btn" data-tab="alimentos">Alimentos</button>
+      </div>
+
+      <div class="menu-grid" id="tab-bebidas">
+        <article class="menu-card">
+          <div class="card-img img-espresso"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Espresso de Origen</h3>
+              <span class="price">$65</span>
+            </div>
+            <p>Shot doble de nuestro blend Tierra Negra — 70% Oaxaca, 30% Chiapas. Notas de chocolate amargo, nuez y caña dulce.</p>
+            <div class="card-tags">
+              <span class="tag">Oaxaca + Chiapas</span>
+              <span class="tag">Intensidad alta</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card featured">
+          <div class="badge-featured">Más pedido</div>
+          <div class="card-img img-latte"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Latte Artesanal</h3>
+              <span class="price">$95</span>
+            </div>
+            <p>Espresso de origen con leche de vaca local texturizada al vapor. Arte latte incluido. Disponible en versión vegana con leche de avena (+$10).</p>
+            <div class="card-tags">
+              <span class="tag">Oaxaca blend</span>
+              <span class="tag">Intensidad media</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="card-img img-pour"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Pour Over V60</h3>
+              <span class="price">$110</span>
+            </div>
+            <p>Filtrado lento en V60 Hario con granos de temporada de Veracruz. Perfil floral con acidez brillante de frutos rojos y final dulce prolongado.</p>
+            <div class="card-tags">
+              <span class="tag">Veracruz single</span>
+              <span class="tag">Filtrado</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="card-img img-cortado"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Cortado Chiapas</h3>
+              <span class="price">$75</span>
+            </div>
+            <p>Espresso ristretto de Chiapas Sierra Madre cortado con leche entera en proporción 1:1. Ideal para quienes buscan intensidad con suavidad.</p>
+            <div class="card-tags">
+              <span class="tag">Chiapas single</span>
+              <span class="tag">Intensidad alta</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-grid hidden" id="tab-frias">
+        <article class="menu-card">
+          <div class="card-img img-cold"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Cold Brew 24h</h3>
+              <span class="price">$90</span>
+            </div>
+            <p>Infusión en frío durante 24 horas con blend Tierra Negra. Servido sobre hielo con toque de naranja y cardamomo. Suave, dulce y muy refrescante.</p>
+            <div class="card-tags">
+              <span class="tag">Infusión fría</span>
+              <span class="tag">Sin acidez</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card featured">
+          <div class="badge-featured">Temporada</div>
+          <div class="card-img img-horchata"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Café Horchata</h3>
+              <span class="price">$105</span>
+            </div>
+            <p>Espresso sobre horchata artesanal de arroz con canela, vainilla y leche condensada. Una fusión que ya es favorita de la colonia.</p>
+            <div class="card-tags">
+              <span class="tag">Firma Tierra</span>
+              <span class="tag">Dulce</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="card-img img-matcha"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Matcha Latte Frío</h3>
+              <span class="price">$100</span>
+            </div>
+            <p>Matcha ceremonial japonés batido con leche de avena sobre hielo. Para quienes prefieren algo sin cafeína intensa pero con mucho carácter.</p>
+            <div class="card-tags">
+              <span class="tag">Sin café</span>
+              <span class="tag">Vegano</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="card-img img-nitro"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Nitro Cold Brew</h3>
+              <span class="price">$120</span>
+            </div>
+            <p>Cold brew infusionado con nitrógeno. Cremoso como una guinness, sin una gota de leche. La experiencia más sorprendente de nuestra barra.</p>
+            <div class="card-tags">
+              <span class="tag">Nitrógeno</span>
+              <span class="tag">Sin lácteos</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-grid hidden" id="tab-alimentos">
+        <article class="menu-card">
+          <div class="card-img img-avo"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Avocado Toast</h3>
+              <span class="price">$135</span>
+            </div>
+            <p>Pan masa madre artesanal, aguacate hass, queso de cabra, jitomate cherry y microgreens. Acompañado de huevo pochado opcional (+$25).</p>
+            <div class="card-tags">
+              <span class="tag">Vegetariano</span>
+              <span class="tag">Brunch</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card featured">
+          <div class="badge-featured">Favorito</div>
+          <div class="card-img img-pan"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Pan Banana Tierra</h3>
+              <span class="price">$65</span>
+            </div>
+            <p>Pan de plátano horneado en casa con nuez de Castilla, chispas de chocolate 70% y un toque de canela. Perfecto con cualquier bebida caliente.</p>
+            <div class="card-tags">
+              <span class="tag">Hecho en casa</span>
+              <span class="tag">Vegetariano</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="card-img img-granola"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Bowl de Granola</h3>
+              <span class="price">$90</span>
+            </div>
+            <p>Granola artesanal tostada con miel de abeja, yogurt griego, fruta de temporada y semillas. Energía para todo el día desde el primer bocado.</p>
+            <div class="card-tags">
+              <span class="tag">Vegetariano</span>
+              <span class="tag">Alta proteína</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="card-img img-croque"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Croque Monsieur</h3>
+              <span class="price">$145</span>
+            </div>
+            <p>Sandwich de jamón serrano y queso gruyère gratinado en pan brioche. Con ensalada verde y mostaza Dijon. El almuerzo definitivo de Roma Norte.</p>
+            <div class="card-tags">
+              <span class="tag">Almuerzo</span>
+              <span class="tag">Clásico</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-cta">
+        <a href="#visitanos" class="btn btn-primary">Ven a probar · Te esperamos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Lo que dicen</p>
+        <h2 class="section-title">La colonia ya los conoce</h2>
+      </div>
+      <div class="testimonios-grid">
+        <blockquote class="testimonio-card">
+          <p>"El mejor pour over que he tomado en la CDMX. El espacio es tranquilo, los baristas explican cada gramo con pasión. Ya es mi oficina de home-office."</p>
+          <footer><strong>Mariana G.</strong> <span>Diseñadora · Roma Norte</span></footer>
+        </blockquote>
+        <blockquote class="testimonio-card featured">
+          <p>"El Cold Brew de 24 horas es simplemente perfecto. Sin acidez, con un dulzor natural increíble. Lo pido cada vez que paso. Imperdible en verano."</p>
+          <footer><strong>Diego V.</strong> <span>Fotógrafo · Condesa</span></footer>
+        </blockquote>
+        <blockquote class="testimonio-card">
+          <p>"Vine por el café y me quedé por el pan de plátano. Ahora vengo cada sábado con mi familia. Los niños piden el café de horchata sin cafeína. ¡Excelente!"</p>
+          <footer><strong>Sofía M.</strong> <span>Mamá y arquitecta · Narvarte</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISÍTANOS -->
+  <section class="visitanos" id="visitanos">
+    <div class="container">
+      <div class="visitanos-grid">
+        <div class="visitanos-info">
+          <p class="section-eyebrow">Encuéntranos</p>
+          <h2 class="section-title">Visítanos en Roma Norte</h2>
+          <div class="info-block">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <p>Orizaba 42, Col. Roma Norte<br />Cuauhtémoc, CDMX, 06700</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Horarios</strong>
+              <p>Lunes a viernes: 7:00 – 21:00<br />Sábado y domingo: 8:00 – 22:00</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Contacto</strong>
+              <p>+52 55 1234 5678<br />hola@cafetierracdmx.mx</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-icon">🚇</span>
+            <div>
+              <strong>Cómo llegar</strong>
+              <p>Metro Insurgentes (L1) · 8 min caminando<br />Estacionamiento en Sonora a 2 cuadras</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+            <a href="#" class="social-btn" aria-label="Facebook">fb</a>
+            <a href="#" class="social-btn" aria-label="WhatsApp">wa</a>
+          </div>
+        </div>
+        <div class="visitanos-map">
+          <div class="map-placeholder">
+            <div class="map-pin">📍</div>
+            <p>Orizaba 42, Roma Norte</p>
+            <small>CDMX, México</small>
+            <a href="https://maps.app.goo.gl/example" class="btn btn-primary map-btn" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER CTA -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Granos frescos cada semana</h2>
+        <p>Suscríbete y recibe alertas de nuevo café de temporada, talleres y eventos especiales en Café Tierra.</p>
+        <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+          <input type="email" placeholder="tu@correo.com" required aria-label="Email para suscripción" />
+          <button type="submit" class="btn btn-primary">Suscribirme</button>
+        </form>
+        <p class="newsletter-note">Sin spam. Solo lo bueno. Cancelación con un click.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Café Tierra</span>
+          </a>
+          <p>Café de especialidad mexicano en el corazón de Roma Norte desde 2015. Porque un buen café cambia el día.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navegar</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#visitanos">Visítanos</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+5255123456">+52 55 1234 5678</a></li>
+            <li><a href="mailto:hola@cafetierracdmx.mx">hola@cafetierracdmx.mx</a></li>
+            <li>Orizaba 42, Roma Norte</li>
+            <li>CDMX, México 06700</li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Horarios</h4>
+          <ul>
+            <li>Lun – Vie: 7:00 – 21:00</li>
+            <li>Sáb – Dom: 8:00 – 22:00</li>
+          </ul>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Facebook">fb</a>
+            <a href="#" aria-label="WhatsApp">wa</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Café Tierra · Todos los derechos reservados · Roma Norte, CDMX</p>
+        <p><a href="#">Aviso de privacidad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
